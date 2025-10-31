@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bxgvf034ta61d"]
+
+[node name="ChoiceButton" type="Button"]
+offset_right = 69.0
+offset_bottom = 33.0
+text = "text"

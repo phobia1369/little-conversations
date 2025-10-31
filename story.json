@@ -1,0 +1,207 @@
+{
+  "characters": {
+	"you": {
+	  "name": "You",
+	  "portraits": {
+		"default": [
+          "res://placeholder.jpg"
+		]
+	  }
+	},
+	"mira": {
+	  "name": "Mira",
+	  "portraits": {
+		"default": [
+		  "res://assets/lady/lady1.jpg",
+		  "res://assets/lady/lady2.jpg",
+		  "res://assets/lady/lady3.jpg",
+		  "res://assets/lady/lady4.jpg",
+		  "res://assets/lady/lady5.jpg",
+          "res://assets/lady/lady6.jpg"
+		]
+	  }
+	},
+	"jonas": {
+	  "name": "Jonas",
+	  "portraits": {
+		"default": [
+		  "res://assets/boy/boy1.jpg",
+		  "res://assets/boy/boy2.jpg",
+		  "res://assets/boy/boy3.jpg",
+		  "res://assets/boy/boy4.jpg",
+		  "res://assets/boy/boy5.jpg",
+          "res://assets/boy/boy6.jpg"
+		]
+	  }
+	},
+	"elise": {
+	  "name": "Elise",
+	  "portraits": {
+		"default": [
+		  "res://assets/baker/baker1.jpg",
+		  "res://assets/baker/baker2.jpg",
+		  "res://assets/baker/baker3.jpg",
+		  "res://assets/baker/baker4.jpg",
+		  "res://assets/baker/baker5.jpg",
+          "res://assets/baker/baker6.jpg"
+		]
+	  }
+	}
+  },
+  "conversation": {
+	"start": {
+	  "character": "you",
+	  "text": "You arrive in the quiet hill‑town of Lumen, standing in front of your new cottage. The rain has just stopped.",
+	  "choices": [
+		{
+		  "text": "Visit the radio station tomorrow.",
+		  "next": "radio_intro"
+		},
+		{
+		  "text": "Explore the town square today.",
+		  "next": "square_intro"
+		}
+	  ]
+	},
+	"radio_intro": {
+	  "character": "mira",
+	  "text": "Welcome, newcomer! I’m Mira, keeper of Lumen Radio. If you ever need anything, swing by 88.2 FM.",
+	  "choices": [
+		{
+		  "text": "Ask Mira about the mysterious \"Echo\".",
+		  "next": "mira_echo"
+		},
+		{
+		  "text": "Offer to help catalog old tapes.",
+		  "next": "mira_help"
+		},
+		{
+		  "text": "Inquire about town events.",
+		  "next": "mira_festival"
+		}
+	  ]
+	},
+	"mira_echo": {
+	  "character": "mira",
+	  "text": "The Echo is a recording from the town’s founding day. Legend says it can shape Lumen’s future.",
+	  "next": "library_meet"
+	},
+	"mira_help": {
+	  "character": "mira",
+	  "text": "Thank you! Here, take this portable recorder. It might come in handy if you ever hear the Echo.",
+	  "next": "library_meet"
+	},
+	"mira_festival": {
+	  "character": "mira",
+	  "text": "The Mid‑Winter Festival is this weekend. Many townsfolk gather, and you’ll hear a lot of stories.",
+	  "next": "library_meet"
+	},
+	"square_intro": {
+	  "character": "elise",
+	  "text": "Hey there! Fresh croissant? I’m Elise, the baker. If you’re curious about the old library, ask me.",
+	  "choices": [
+		{
+		  "text": "Ask Elise about the library’s secret entrance.",
+		  "next": "elise_secret"
+		},
+		{
+		  "text": "Chat about town history.",
+		  "next": "elise_history"
+		},
+		{
+		  "text": "Leave the stall and wander on.",
+		  "next": "library_meet"
+		}
+	  ]
+	},
+	"elise_secret": {
+	  "character": "elise",
+	  "text": "There’s a hidden back door behind the clock tower. Jonas knows how to open it. Take this small pass.",
+	  "next": "library_meet"
+	},
+	"elise_history": {
+	  "character": "elise",
+	  "text": "Rumor has it Mira once tried to find the Echo and got lost in the library. Something about a locked “Listening Room”.",
+	  "next": "library_meet"
+	},
+	"library_meet": {
+	  "character": "jonas",
+	  "text": "You’ve found the abandoned Lumen Library. I’m Jonas – I’ve been trying to open the sealed Listening Room for weeks.",
+	  "choices": [
+		{
+		  "text": "Ask Jonas to help you open the lock (you need a tool).",
+		  "next": "jonas_key"
+		},
+		{
+		  "text": "Search for a key on your own.",
+		  "next": "search_key"
+		},
+		{
+		  "text": "Leave and come back later.",
+		  "next": "listening_room"
+		}
+	  ]
+	},
+	"jonas_key": {
+	  "character": "jonas",
+	  "text": "If you have a proper key or a recorder, I’ll trust you with the lock. Hand it over and I’ll give you the skeleton key.",
+	  "next": "listening_room"
+	},
+	"search_key": {
+	  "character": "you",
+	  "text": "You head toward the clock tower, remembering Elise’s hint.",
+	  "next": "clock_tower"
+	},
+	"clock_tower": {
+	  "character": "you",
+	  "text": "Inside the dusty attic you discover an old copper key etched with “Lumen 1847”.",
+	  "next": "listening_room"
+	},
+	"listening_room": {
+	  "character": "you",
+	  "text": "You stand before the sealed Listening Room beneath the library. The door is either unlocked with a key you’ve found, opened by Jonas, or you must slip in through the hidden back‑door.",
+	  "choices": [
+		{
+		  "text": "Enter the room and play the Echo as it is.",
+		  "next": "ending_quiet"
+		},
+		{
+		  "text": "Record a new message over the Echo (requires the recorder).",
+		  "next": "ending_new"
+		},
+		{
+		  "text": "Silence the Echo completely (break the phonograph).",
+		  "next": "ending_blank"
+		},
+		{
+		  "text": "Hide the Echo again and walk away.",
+		  "next": "ending_guardian"
+		}
+	  ]
+	},
+	"ending_quiet": {
+	  "character": "you",
+	  "text": "The phonograph spins, replaying the founders’ original words. Lumen remains a quiet, self‑sufficient hamlet. You become its caretaker of stories.",
+	  "next": "end_convo"
+	},
+	"ending_new": {
+	  "character": "you",
+	  "text": "You lay down your own voice, urging the town to open its gates. The record clicks, and Lumen soon buzzes with traders, travelers, and new possibilities.",
+	  "next": "end_convo"
+	},
+	"ending_blank": {
+	  "character": "you",
+	  "text": "You smash the needle, silencing the recording forever. The founders’ decision fades from memory; Lumen drifts into a bland, generic suburb.",
+	  "next": "end_convo"
+	},
+	"ending_guardian": {
+	  "character": "you",
+	  "text": "You lock the phonograph back inside and walk away. The secret stays buried, and you meet Mira occasionally to discuss other forgotten whispers.",
+	  "next": "end_convo"
+	},
+	"end_convo": {
+	  "character": "you",
+	  "text": "Your conversation in Lumen comes to an end… for now."
+	}
+  }
+}
